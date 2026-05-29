@@ -1,0 +1,7 @@
+﻿metric,value,notes
+airports_in_metadata,7698.0,
+routes_after_filtering,66759.0,direct routes with valid airport IDs
+airline_nodes,3214.0,
+airline_edges,18858.0,
+airline_largest_component_nodes,3188.0,
+airline_largest_component_fraction,0.9919103920348475,

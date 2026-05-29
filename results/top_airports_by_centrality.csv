@@ -1,0 +1,81 @@
+﻿metric,rank,airport_id,iata,name,city,country,value
+degree,1,580,AMS,Amsterdam Airport Schiphol,Amsterdam,Netherlands,0.0771864301276066
+degree,2,340,FRA,Frankfurt am Main Airport,Frankfurt,Germany,0.07594148770619359
+degree,3,1382,CDG,Charles de Gaulle International Airport,Paris,France,0.07469654528478058
+degree,4,1701,ISL,Atatürk International Airport,Istanbul,Turkey,0.07251789604730781
+degree,5,3682,ATL,Hartsfield Jackson Atlanta International Airport,Atlanta,United States,0.06753812636165578
+degree,6,3830,ORD,Chicago O'Hare International Airport,Chicago,United States,0.06411453470277
+degree,7,3364,PEK,Beijing Capital International Airport,Beijing,China,0.06380329909741675
+degree,8,346,MUC,Munich Airport,Munich,Germany,0.059757236227824466
+degree,9,3670,DFW,Dallas Fort Worth International Airport,Dallas-Fort Worth,United States,0.05851229380641146
+degree,10,4029,DME,Domodedovo International Airport,Moscow,Russia,0.05851229380641146
+degree,11,2188,DXB,Dubai International Airport,Dubai,United Arab Emirates,0.0575785869903517
+degree,12,507,LHR,London Heathrow Airport,London,United Kingdom,0.05322128851540617
+degree,13,3751,DEN,Denver International Airport,Denver,United States,0.05259881730469966
+degree,14,3550,IAH,George Bush Intercontinental Houston Airport,Houston,United States,0.05259881730469966
+degree,15,502,LGW,London Gatwick Airport,London,United Kingdom,0.05135387488328665
+degree,16,1218,BCN,Barcelona International Airport,Barcelona,Spain,0.050731403672580146
+degree,17,3797,JFK,John F Kennedy International Airport,New York,United States,0.05042016806722689
+degree,18,1555,FCO,Leonardo da Vinci–Fiumicino Airport,Rome,Italy,0.05042016806722689
+degree,19,1229,MAD,Adolfo Suárez Madrid–Barajas Airport,Madrid,Spain,0.04948646125116714
+degree,20,302,BRU,Brussels Airport,Brussels,Belgium,0.04761904761904762
+betweenness,1,1382,CDG,Charles de Gaulle International Airport,Paris,France,0.06356262621939444
+betweenness,2,3484,LAX,Los Angeles International Airport,Los Angeles,United States,0.06050259474120826
+betweenness,3,3774,ANC,Ted Stevens Anchorage International Airport,Anchorage,United States,0.05842672051046858
+betweenness,4,2188,DXB,Dubai International Airport,Dubai,United Arab Emirates,0.05540561393470792
+betweenness,5,340,FRA,Frankfurt am Main Airport,Frankfurt,Germany,0.052431844444137836
+betweenness,6,580,AMS,Amsterdam Airport Schiphol,Amsterdam,Netherlands,0.05106300943127381
+betweenness,7,3364,PEK,Beijing Capital International Airport,Beijing,China,0.049788107062535635
+betweenness,8,3830,ORD,Chicago O'Hare International Airport,Chicago,United States,0.04658286152465758
+betweenness,9,193,YYZ,Lester B. Pearson International Airport,Toronto,Canada,0.04434536764359599
+betweenness,10,1701,ISL,Atatürk International Airport,Istanbul,Turkey,0.042427894678090945
+betweenness,11,2564,GRU,Guarulhos - Governador André Franco Montoro International Airport,Sao Paulo,Brazil,0.04168593147197754
+betweenness,12,507,LHR,London Heathrow Airport,London,United Kingdom,0.03709772650134458
+betweenness,13,2279,NRT,Narita International Airport,Tokyo,Japan,0.035305778536582594
+betweenness,14,3361,SYD,Sydney Kingsford Smith International Airport,Sydney,Australia,0.03476803722176668
+betweenness,15,3577,SEA,Seattle Tacoma International Airport,Seattle,United States,0.03299628935725838
+betweenness,16,3320,BNE,Brisbane International Airport,Brisbane,Australia,0.032301104582610735
+betweenness,17,3316,SIN,Singapore Changi Airport,Singapore,Singapore,0.030732737662625485
+betweenness,18,3670,DFW,Dallas Fort Worth International Airport,Dallas-Fort Worth,United States,0.029890937888045387
+betweenness,19,3682,ATL,Hartsfield Jackson Atlanta International Airport,Atlanta,United States,0.029880569592623966
+betweenness,20,4029,DME,Domodedovo International Airport,Moscow,Russia,0.029677822890215852
+eigenvector,1,580,AMS,Amsterdam Airport Schiphol,Amsterdam,Netherlands,0.16793442710303422
+eigenvector,2,340,FRA,Frankfurt am Main Airport,Frankfurt,Germany,0.16643581237409355
+eigenvector,3,1382,CDG,Charles de Gaulle International Airport,Paris,France,0.15949845216835637
+eigenvector,4,346,MUC,Munich Airport,Munich,Germany,0.14858755422162612
+eigenvector,5,1555,FCO,Leonardo da Vinci–Fiumicino Airport,Rome,Italy,0.13638046181656802
+eigenvector,6,507,LHR,London Heathrow Airport,London,United Kingdom,0.13596295211957643
+eigenvector,7,1701,ISL,Atatürk International Airport,Istanbul,Turkey,0.1291973381630216
+eigenvector,8,1218,BCN,Barcelona International Airport,Barcelona,Spain,0.12820427898914874
+eigenvector,9,1678,ZRH,Zürich Airport,Zurich,Switzerland,0.12605322375260303
+eigenvector,10,1229,MAD,Adolfo Suárez Madrid–Barajas Airport,Madrid,Spain,0.1230324219516229
+eigenvector,11,302,BRU,Brussels Airport,Brussels,Belgium,0.12300441257945127
+eigenvector,12,599,DUB,Dublin Airport,Dublin,Ireland,0.11609629946262821
+eigenvector,13,345,DUS,Düsseldorf Airport,Duesseldorf,Germany,0.11515101886496391
+eigenvector,14,478,MAN,Manchester Airport,Manchester,United Kingdom,0.1148447473915683
+eigenvector,15,502,LGW,London Gatwick Airport,London,United Kingdom,0.11458995949481848
+eigenvector,16,1613,VIE,Vienna International Airport,Vienna,Austria,0.11406354641088697
+eigenvector,17,609,CPH,Copenhagen Kastrup Airport,Copenhagen,Denmark,0.10944476594609219
+eigenvector,18,3797,JFK,John F Kennedy International Airport,New York,United States,0.1065834836039987
+eigenvector,19,1524,MXP,Malpensa International Airport,Milano,Italy,0.10549234816102983
+eigenvector,20,2188,DXB,Dubai International Airport,Dubai,United Arab Emirates,0.1034882633448838
+pagerank,1,3682,ATL,Hartsfield Jackson Atlanta International Airport,Atlanta,United States,0.004825926991541995
+pagerank,2,3830,ORD,Chicago O'Hare International Airport,Chicago,United States,0.004497053015029729
+pagerank,3,1701,ISL,Atatürk International Airport,Istanbul,Turkey,0.004482817562004068
+pagerank,4,3670,DFW,Dallas Fort Worth International Airport,Dallas-Fort Worth,United States,0.004429620992565481
+pagerank,5,3751,DEN,Denver International Airport,Denver,United States,0.004387835161307114
+pagerank,6,1382,CDG,Charles de Gaulle International Airport,Paris,France,0.004171145801270643
+pagerank,7,4029,DME,Domodedovo International Airport,Moscow,Russia,0.004137454800162357
+pagerank,8,580,AMS,Amsterdam Airport Schiphol,Amsterdam,Netherlands,0.00410563109236381
+pagerank,9,340,FRA,Frankfurt am Main Airport,Frankfurt,Germany,0.004046465744405043
+pagerank,10,3364,PEK,Beijing Capital International Airport,Beijing,China,0.003930239655885122
+pagerank,11,2188,DXB,Dubai International Airport,Dubai,United Arab Emirates,0.003730734948097169
+pagerank,12,3550,IAH,George Bush Intercontinental Houston Airport,Houston,United States,0.003668863789598274
+pagerank,13,3484,LAX,Los Angeles International Airport,Los Angeles,United States,0.0033977500303115434
+pagerank,14,3361,SYD,Sydney Kingsford Smith International Airport,Sydney,Australia,0.003278614608803027
+pagerank,15,193,YYZ,Lester B. Pearson International Airport,Toronto,Canada,0.003095016566546399
+pagerank,16,3797,JFK,John F Kennedy International Airport,New York,United States,0.003037735486987898
+pagerank,17,3858,MSP,Minneapolis-St Paul International/Wold-Chamberlain Airport,Minneapolis,United States,0.0030073703347005395
+pagerank,18,3576,MIA,Miami International Airport,Miami,United States,0.002990336616810996
+pagerank,19,2709,BOG,El Dorado International Airport,Bogota,Colombia,0.0029866353799442237
+pagerank,20,3406,PVG,Shanghai Pudong International Airport,Shanghai,China,0.002975179179501053
